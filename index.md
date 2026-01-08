@@ -16,3 +16,16 @@ Uygulama reklam göstermez ve kullanıcı davranışlarını izlemek için üç�
 
 ## İletişim
 Bu gizlilik politikasıyla ilgili sorular için: **biolightant@gmail.com**
+
+## Veri silme talebi
+Uygulamadaki firma/evrak kayıtları **cihazınızda yerel olarak** tutulur.  
+Bu veriler, **uygulamayı kaldırdığınızda** cihazınızdan silinir. (Uygulama içinde ayrıca “verileri sıfırla” seçeneği yoktur.)
+
+Premium/satın alma işlemleri **Google Play** üzerinden yürütülür. Satın alma doğrulaması için **RevenueCat** kullanılabilir.  
+Satın alma kaydı / abonelik / destek ve ilgili kayıtların silinmesiyle ilgili talepleriniz için: **biolightant@gmail.com**
+
+E-postanızda şu bilgileri yazın:
+- Uygulama adı: Cari Hesap Defteri
+- Talep: Veri silme / satın alma kaydı desteği
+- (Varsa) Google Play sipariş numarası (GPA…)
+- (Varsa) satın alma tarihi
