@@ -1,6 +1,6 @@
 # Cari Hesap Defteri — Gizlilik Politikası
 
-Son güncelleme: **4 Kasım 2026**  
+Son güncelleme: **12 Kasım 2026**  
 Geliştirici: **Biolight Apps**  
 İletişim ve destek: **[biolightant@gmail.com](mailto:biolightant@gmail.com)**
 
@@ -53,9 +53,13 @@ Abonelik yönetimi:
 
 Satın alma kayıtları ve bunların saklanması, ilgili mağaza ve satın alma doğrulama hizmetinin süreçlerine tabidir.
 
+## Uygulama analitiği
+
+Cari Hesap Defteri, Firebase Analytics bulunan sürümlerinde ilk açılış ve oturum başlangıcı gibi kullanım olaylarını Google’a gönderir. Bu ölçümde uygulama sürümü, cihaz ve işletim sistemi bilgileri ile şehir veya ülke düzeyinde yaklaşık konum işlenebilir. İlk açılış olayı, Google Ads kampanyalarının uygulamaya kaç yeni kullanıcı getirdiğini ölçmek için kullanılabilir. Firma, hareket ve çek kayıtlarınız ile Google Drive yedekleriniz analitik olaylarına eklenmez.
+
 ## Güvenlik, reklam ve destek
 
-Google ile hesap ve Drive iletişimi HTTPS üzerinden yapılır. Cihazınızın ve Google hesabınızın erişim güvenliğini korumanız önemlidir. Uygulama reklam göstermez; Google'dan alınan verileri reklam amacıyla kullanmaz.
+Google ile hesap ve Drive iletişimi HTTPS üzerinden yapılır. Cihazınızın ve Google hesabınızın erişim güvenliğini korumanız önemlidir. Uygulama reklam göstermez. Google hesabınızdan ve Drive’dan alınan verileri reklam amacıyla kullanmaz.
 
 Destek için bize e-posta gönderdiğinizde, ilettiğiniz bilgiler talebinizi incelemek ve yanıtlamak için kullanılır. Kayıt veya satın alma ile ilgili talepler için **[biolightant@gmail.com](mailto:biolightant@gmail.com)** adresine yazabilirsiniz. Uygulama adını, iOS/Android bilgisini ve talebinizi belirtmeniz yeterlidir. Satın alma desteği gerekiyorsa ilgili mağaza sipariş numarasını ekleyebilirsiniz. Google şifrenizi veya erişim belirteçlerinizi paylaşmayın.
 
